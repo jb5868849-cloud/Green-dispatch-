@@ -1,0 +1,6 @@
+{
+  "name": "GreenDispatch",
+  "description": "On-demand eco-friendly waste collection network for aboboyaa riders and trucks in Ghana.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
